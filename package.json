@@ -1,0 +1,30 @@
+{
+  "name": "undoturn",
+  "version": "0.1.0",
+  "description": "Undo any AI coding agent turn. Codex, Claude Code, Gemini CLI or anything else: every turn is snapshotted in a shadow git repo, and one command puts your files back.",
+  "type": "module",
+  "bin": {
+    "undoturn": "bin/undoturn.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "codex",
+    "claude-code",
+    "gemini-cli",
+    "undo",
+    "rewind",
+    "checkpoint",
+    "ai-agent",
+    "hooks"
+  ],
+  "license": "MIT"
+}
