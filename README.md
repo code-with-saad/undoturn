@@ -66,4 +66,4 @@ build caches and logs are skipped.
 the file, and `undoturn uninstall` removes exactly those hooks. Codex asks you to trust
 new hooks once with `/hooks`.
 
-MIT license.
+MIT license. Tested live with Claude Code; Codex and Gemini CLI hooks follow their official hook docs.
