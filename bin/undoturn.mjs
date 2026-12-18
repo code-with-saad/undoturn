@@ -284,7 +284,7 @@ function cmdList(store, args) {
 function cmdDiff(store, arg) {
   const state = store.load();
   const t = pickTurn(state, arg, false);
-  console.log(c.bold(`#${t.n} ${t.agent} ${ago(t.at)}`) + (t.prompt ? '  "' + t.prompt.slice(0, 80) + '"' : ''));
+  console.log(c.bold(`#${t.n} ${t.agent} ${ago(t.at)}`) + (t.prompt ? '  "' + t.prompt.replace(/\s+/g, ' ').slice(0, 80) + '"' : ''));
   process.stdout.write(store.git(['diff', '--no-renames', ...(process.stdout.isTTY ? ['--color'] : []), t.pre, t.post]));
 }
 
